@@ -1,0 +1,9 @@
+# Pinned to the versions this workshop was built and tested against, so every
+# instance installs the same packages.
+strands-agents==1.63.0
+mcp==2.2.0
+boto3==1.43.103
+openai==3.69.1  # only needed for --provider chatgpt
+
+# Lab 4 renders the notes to HTML before publishing them.
+markdown==3.8.1
